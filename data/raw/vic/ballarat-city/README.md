@@ -1,0 +1,1 @@
+https://data.ballarat.vic.gov.au/api/explore/v2.1/catalog/datasets/waste-collection-days/exports/json?lang=en&timezone=Australia%2FMelbourne

@@ -28,3 +28,7 @@ output/
 
 # Logs
 logs/
+
+# data
+data/**/*.json
+data/**/*.jsonl
